@@ -51,7 +51,18 @@
 | `institution_flows.parquet` | 机构到机构的跨国流向 |
 | `country_stock.csv` | 各国历年作者存量 |
 
-仓库里的 `data/` 放汇总表和抽样：国家流向、各国存量、分学科流向、机构表、机构流向，以及跨国次数最多的 10 万名作者和 2 万条流动样例。作者全表、流动全表和逐年任职明细超过 GitHub 单文件限制，留在本机 `E:\talent-migration-data`。
+仓库里的 `data/` 放汇总表和抽样：国家流向、各国存量、分学科流向、机构表、机构流向，以及跨国次数最多的 10 万名作者和 2 万条流动样例。
+
+作者全表、流动全表和逐年任职明细在 [v1.0.0](https://github.com/xiaoyangyyy/talent-migration/releases/tag/v1.0.0)：
+
+| 文件 | 内容 |
+| --- | --- |
+| `authors.parquet` | 作者全表 |
+| `country_moves.parquet` | 跨国流动全表 |
+| `institution_moves.parquet` | 同国换机构全表 |
+| `author_stays_part01.parquet` … `author_stays_part04.parquet` | 逐年任职明细，四卷合在一起是全表 |
+
+四卷任职明细可以一起读：`read_parquet('author_stays_part*.parquet')`。
 
 间隔很长的流动，常见于同名作者被合并，或早期年份本身不可靠。`gap_years` 可用来筛选。
 
