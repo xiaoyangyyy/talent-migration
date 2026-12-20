@@ -1,0 +1,23 @@
+{
+  "snapshot_date": "2026-10-14",
+  "authors_in_snapshot": 101066311,
+  "authors_with_affiliation": 47376356,
+  "authors_with_country_move": 3315967,
+  "country_moves": 5241880,
+  "institution_moves": 7943020,
+  "country_flow_rows": 220486,
+  "stays": 257880860,
+  "year_min": 1800,
+  "year_max": 2026,
+  "max_country_move_gap_years": 226,
+  "min_authors_required": 1000000,
+  "full_tables": "E:\\talent-migration-data",
+  "authors_with_orcid": 10294540,
+  "authors_with_field": 47270036,
+  "return_moves": 2253383,
+  "institutions": 125019,
+  "institutions_with_type": 124930,
+  "country_field_flow_rows": 963713,
+  "institution_flow_rows": 3167212,
+  "enriched": true
+}
